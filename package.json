@@ -1,0 +1,20 @@
+{
+  "name": "database-min",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "start": "concurrently \"npm run start:server\" \"npm run start:client\"",
+    "dev": "concurrently \"npm run dev:server\" \"npm run dev:client\"",
+    "start:server": "npm --prefix server start",
+    "dev:server": "npm --prefix server run dev",
+    "start:client": "npm --prefix client run dev",
+    "dev:client": "npm --prefix client run dev",
+    "build:client": "npm --prefix client run build",
+    "deploy:client": "npm --prefix client run deploy",
+    "deploy:backend-note": "node -e \"console.log('Backend deploy is manual: deploy the server folder to Render/Railway/Fly and set CLIENT_ORIGIN to your GitHub Pages URL.')\"",
+    "deploy-all": "node scripts/deploy-all.cjs"
+  },
+  "devDependencies": {
+    "concurrently": "^9.2.1"
+  }
+}

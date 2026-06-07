@@ -1,0 +1,24 @@
+# Dependencies
+node_modules/
+client/node_modules/
+server/node_modules/
+
+# Build output
+client/dist/
+
+# SQLite databases (runtime data — regenerated on first start)
+*.db
+*.db-shm
+*.db-wal
+server/database.db
+server/sql_lab.db
+
+# Environment files with real secrets
+server/.env
+client/.env
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+*.log
